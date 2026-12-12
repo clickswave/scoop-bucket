@@ -1,5 +1,5 @@
 {
-    "version": "0.1.48",
+    "version": "0.1.50",
     "description": "CLI that installs recon and vulnerability scanning engines and manages nodes",
     "homepage": "https://crossfyre.io/toolchain",
     "license": {
@@ -12,9 +12,9 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://bins.crossfyre.io/crossfyre/v0.1.48/crossfyre-v0.1.48-windows-x86_64.zip",
-            "hash": "95e32d77008a3c58509ecf47a20eced1005dc357442054d5bdec37e648f3be43",
-            "extract_dir": "crossfyre-v0.1.48-windows-x86_64"
+            "url": "https://bins.crossfyre.io/crossfyre/v0.1.50/crossfyre-v0.1.50-windows-x86_64.zip",
+            "hash": "b80ffa8c57347c1a74e9a58a9de888a89b8e5ee5d97bac32828a723081d1851d",
+            "extract_dir": "crossfyre-v0.1.50-windows-x86_64"
         }
     },
     "bin": "crossfyre.exe",
